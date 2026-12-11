@@ -1,0 +1,61 @@
+lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
+lo1,s01f29,p2,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,AI,OK,,AI-assisted; local/visual/lo1_qc1.jpg row 1; Xe thật; đáy và chiều cao phù hợp điểm/camera.
+lo1,s01f29,p10,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,AI,E6,chinh,"AI-assisted; local/visual/lo1_qc1.jpg row 2; Cam07/08: box Car bao cây và bụi cây, không thấy xe."
+lo1,s01f29,p16,Cyclist,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,AI,E6,chinh,"AI-assisted; local/visual/lo1_qc1.jpg row 3; Cam05/06: box Cyclist bao thân cây, không thấy người/xe đạp."
+lo1,s01f59,p15,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,AI,OK,,AI-assisted; local/visual/lo1_qc1.jpg row 4; Xe thật; camera trước và điểm LiDAR phù hợp.
+lo1,s03f21,p6,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,AI,OK,,"AI-assisted; local/visual/lo1_qc2.jpg row 1; Xe thật bị khuất một phần; điểm ít, camera xác nhận xe."
+lo1,s03f21,p14,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,AI,OK,,AI-assisted; local/visual/lo1_qc2.jpg row 2; Xe thật; camera09/05 và đáy phù hợp.
+lo1,s03f21,p17,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,AI,OK,,"AI-assisted; local/visual/lo1_qc2.jpg row 3; Xe thật; camera03/01 xác nhận, không đủ bằng chứng lỗi đáng kể."
+lo1,s03f49,p23,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,AI,E6,chinh,"AI-assisted; local/visual/lo1_qc2.jpg row 4; Cam06: box Car nằm trên bụi cây, không có xe trong vùng box."
+lo1,s03f49,p24,Pedestrian,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,AI,E6,chinh,"AI-assisted; local/visual/lo1_qc3.jpg row 1; Cam09/05: box Pedestrian nằm trên thân/cành cây, không thấy người."
+lo1,s03f49,p39,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,AI,OK,,AI-assisted; local/visual/lo1_qc3.jpg row 2; Xe thật; box và mặt đất phù hợp hai camera.
+lo2,s01f05,p22,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,AI,OK,,AI-assisted; local/visual/lo2_qc1.jpg row 1; Xe thật trong cam09; cam05 bị xe gần che.
+lo2,s01f44,p5,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,AI,OK,,"AI-assisted; local/visual/lo2_qc1.jpg row 2; Xe phía trước bị xe gần che; điểm phía sau xe phù hợp, chưa thấy lỗi rõ."
+lo2,s01f44,p18,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,AI,OK,,AI-assisted; local/visual/lo2_qc1.jpg row 3; Người và xe hai bánh thật trên cam01/07.
+lo2,s01f44,p26,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,AI,E3,chinh,"AI-assisted; local/visual/lo2_qc1.jpg row 4; Chiều dài Cyclist 0,84 m, dưới 1,6 m của Bảng 4.3; box cắt hẹp vật thể."
+lo2,s02f22,p17,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,AI,OK,,AI-assisted; local/visual/lo2_qc2.jpg row 1; Xe thật trên cam03/01; đáy gần mặt đất.
+lo2,s05f28,p1,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,AI,OK,,AI-assisted; local/visual/lo2_qc2.jpg row 2; Xe thật trên cam09/05; điểm bên hông khớp.
+lo2,s05f28,p9,Bus,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,AI,E3,chinh,"AI-assisted; local/visual/lo2_qc2.jpg row 3; Bus dài 6,35 m, ngoài khoảng 10–18,5 m; có thể là minibus, cần rà lại taxonomy trước sửa."
+lo2,s05f28,p12,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,AI,E6,chinh,"AI-assisted; local/visual/lo2_qc2.jpg row 4; Cam08: box nằm trong bụi/cây, điểm dạng thân cây; không thấy người."
+lo2,s05f28,p13,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,AI,E6,chinh,"AI-assisted; local/visual/lo2_qc3.jpg row 1; Cam03/01: box Car nằm trên bụi cây, không thấy xe."
+lo2,s05f28,p19,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,AI,E6,chinh,"AI-assisted; local/visual/lo2_qc3.jpg row 2; Cam05: box Cyclist bao cọc trước tủ kỹ thuật, không thấy người/xe."
+lo3,s01f33,p3,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,AI,E6,chinh,"AI-assisted; local/visual/lo3_qc1.jpg row 1; Cam06/05: Cyclist bao cây bụi, không có người/xe."
+lo3,s03f14,p5,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,AI,OK,,AI-assisted; local/visual/lo3_qc1.jpg row 2; Xe thật bị che một phần; điểm và camera09/05 phù hợp.
+lo3,s03f45,p33,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,AI,OK,,"AI-assisted; local/visual/lo3_qc1.jpg row 3; Xe thật phía sau; cam09 rõ, cam05 bị thân xe cảm biến che."
+lo3,s03f45,p35,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,AI,OK,,"AI-assisted; local/visual/lo3_qc1.jpg row 4; Điểm thưa; xe phía trước bị xe gần che, chưa thấy sai hình học rõ."
+lo3,s05f12,p3,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,AI,E6,chinh,"AI-assisted; local/visual/lo3_qc2.jpg row 1; Cam03/01: box nằm trên dải cây phân cách, không bao chiếc xe phía sau."
+lo3,s05f12,p5,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,AI,OK,,AI-assisted; local/visual/lo3_qc2.jpg row 2; Xe thật; silhouette LiDAR và camera05 phù hợp.
+lo3,s05f12,p9,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,AI,E6,chinh,"AI-assisted; local/visual/lo3_qc2.jpg row 3; Cam01/06: box nằm trên bụi cây, cạnh xe van; không bao xe van."
+lo3,s05f12,p21,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,AI,E4,chinh,"AI-assisted; local/visual/lo3_qc2.jpg row 4; Cam09/05: vùng box là xe hai bánh bên đường, không phải Car; cần sửa class và kích thước."
+lo3,s05f12,p33,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,AI,OK,,AI-assisted; local/visual/lo3_qc3.jpg row 1; Xe thật; mái và đáy phù hợp điểm LiDAR.
+lo3,s05f24,p23,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,AI,E4,chinh,"AI-assisted; local/visual/lo3_qc3.jpg row 2; Cam07: box Car bao người/xe hai bánh và phần trống, không có ô tô."
+lo4,s02f06,p27,Car,f8dff26d8729ad09b3cd03eea6433f46ff3e387ed17ba10218a3bf4b7755d5d4,AI,E2,chinh,"AI-assisted; local/visual/lo4_qc1.jpg row 1; Đáy -1,455 so ground -1,793: lệch 0,338 m; không có camera hợp lệ, chưa xác nhận class."
+lo4,s02f27,p23,Car,f8dff26d8729ad09b3cd03eea6433f46ff3e387ed17ba10218a3bf4b7755d5d4,AI,E6,chinh,"AI-assisted; local/visual/lo4_qc1.jpg row 2; Cam03/01: box Car trên vỉa hè/cọc, không có xe."
+lo4,s03f52,p5,Car,f8dff26d8729ad09b3cd03eea6433f46ff3e387ed17ba10218a3bf4b7755d5d4,AI,E6,chinh,"AI-assisted; local/visual/lo4_qc1.jpg row 3; Cam03/01: box Car trên dải cây cạnh xe đỏ, không bao xe thật."
+lo4,s03f52,p8,Cyclist,f8dff26d8729ad09b3cd03eea6433f46ff3e387ed17ba10218a3bf4b7755d5d4,AI,E6,chinh,"AI-assisted; local/visual/lo4_qc1.jpg row 4; Cam09/08: Cyclist bao cây, không thấy người/xe."
+lo4,s03f52,p36,Cyclist,f8dff26d8729ad09b3cd03eea6433f46ff3e387ed17ba10218a3bf4b7755d5d4,AI,E6,chinh,"AI-assisted; local/visual/lo4_qc2.jpg row 1; Cam05/06: Cyclist bao bụi cây, không có vật đúng lớp."
+lo4,s04f07,p24,Car,f8dff26d8729ad09b3cd03eea6433f46ff3e387ed17ba10218a3bf4b7755d5d4,AI,OK,,"AI-assisted; local/visual/lo4_qc2.jpg row 2; Xe thật; kích thước sau sửa và đáy phù hợp, camera05 bị lan can che."
+lo4,s04f27,p1,Car,f8dff26d8729ad09b3cd03eea6433f46ff3e387ed17ba10218a3bf4b7755d5d4,AI,E7,chinh,"AI-assisted; local/visual/lo4_qc2.jpg row 3; Cam05/06 và BEV: box lệch về phía sau xe, phần đầu xe nằm ngoài box hơn 0,3 m."
+lo4,s04f27,p4,Car,f8dff26d8729ad09b3cd03eea6433f46ff3e387ed17ba10218a3bf4b7755d5d4,AI,E3,nhe,"AI-assisted; local/visual/lo4_qc2.jpg row 4; Chiều dài 3,54 m dưới Bảng 4.3; điểm ít, chưa đủ bằng chứng sửa thêm; ground không ước lượng được."
+lo4,s04f27,p17,Car,f8dff26d8729ad09b3cd03eea6433f46ff3e387ed17ba10218a3bf4b7755d5d4,AI,OK,,AI-assisted; local/visual/lo4_qc3.jpg row 1; Xe thật; đáy và mái phù hợp camera03/01 sau sửa.
+lo5,s01f40,p21,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,AI,E6,chinh,"AI-assisted; local/visual/lo5_qc1.jpg row 1; Cam06: Cyclist trên bụi cây; cam05 bị xe gần che, không có người/xe tại box."
+lo5,s01f40,p34,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,AI,OK,,"AI-assisted; local/visual/lo5_qc1.jpg row 2; Xe thật phía sau, cam09 rõ và LiDAR phía trước xe phù hợp."
+lo5,s02f33,p2,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,AI,E7,chinh,AI-assisted; local/visual/lo5_qc1.jpg row 3; Cam03/01: box lệch ngang sang vùng trống cạnh xe; chỉ 1 điểm trong box.
+lo5,s02f33,p23,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,AI,OK,,"AI-assisted; local/visual/lo5_qc1.jpg row 4; Xe thật bị xe gần che, LiDAR thưa; chưa thấy lỗi rõ."
+lo5,s02f33,p26,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,AI,OK,,AI-assisted; local/visual/lo5_qc2.jpg row 1; Xe thật trên cam09/05; đáy phù hợp.
+lo5,s02f33,p27,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,AI,E6,chinh,"AI-assisted; local/visual/lo5_qc2.jpg row 2; Cam06: box Car trên cây và bồn cây, không có xe."
+lo5,s04f13,p1,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,AI,E6,chinh,"AI-assisted; local/visual/lo5_qc2.jpg row 3; Cam05/06: Cyclist bao cây bụi, không có người/xe."
+lo5,s04f13,p19,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,AI,E6,chinh,"AI-assisted; local/visual/lo5_qc2.jpg row 4; Cam01/06: Car bao hàng rào/bồn cây, không có ô tô."
+lo5,s04f58,p10,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,AI,OK,,AI-assisted; local/visual/lo5_qc3.jpg row 1; Người và xe hai bánh thật; hướng và điểm phù hợp hai camera.
+lo5,s04f58,p13,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,AI,OK,,AI-assisted; local/visual/lo5_qc3.jpg row 2; Xe thật; mặt sau và đáy phù hợp.
+lo5,s05f19,p8,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,AI,OK,,"AI-assisted; local/visual/lo5_qc3.jpg row 3; Cam01/07 xác nhận xe trắng sau hàng cây; LiDAR có nhiễu cây, độ tin cậy vừa."
+lo5,s05f19,p16,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,AI,E2,chinh,"AI-assisted; local/visual/lo5_qc3.jpg row 4; Đáy -1,330 so ground -1,667: cao 0,337 m; chỉ 1 điểm, camera có che khuất nên chưa kết luận class/yaw."
+lo6,s01f43,p4,Cyclist,0b3a91de9ef369860ab79919a8d2e67ab580868a82387fe455cfa57d6e471ba5,AI,E6,chinh,"AI-assisted; local/visual/lo6_qc1.jpg row 1; LiDAR dạng mặt phẳng cây, camera05/06 bị xe xanh che; nghi box ma, độ tin cậy thấp: bắt buộc rà lại trước dùng làm nhãn chuẩn."
+lo6,s01f43,p23,Cyclist,0b3a91de9ef369860ab79919a8d2e67ab580868a82387fe455cfa57d6e471ba5,AI,E2,chinh,"AI-assisted; local/visual/lo6_qc1.jpg row 2; Người đi xe thật; đáy box cao hơn mặt đường 0,549 m, bánh xe nằm dưới box ở cả cam08/07."
+lo6,s01f56,p9,Cyclist,0b3a91de9ef369860ab79919a8d2e67ab580868a82387fe455cfa57d6e471ba5,AI,E2,chinh,"AI-assisted; local/visual/lo6_qc1.jpg row 3; Xe hai bánh thật trên cam09/08; đáy cao hơn ground 0,400 m."
+lo6,s01f56,p16,Car,0b3a91de9ef369860ab79919a8d2e67ab580868a82387fe455cfa57d6e471ba5,AI,OK,,AI-assisted; local/visual/lo6_qc1.jpg row 4; Xe thật bị xe gần che một phần; đáy sau sửa gần ground.
+lo6,s01f56,p25,Cyclist,0b3a91de9ef369860ab79919a8d2e67ab580868a82387fe455cfa57d6e471ba5,AI,E6,chinh,"AI-assisted; local/visual/lo6_qc2.jpg row 1; Cam05: Cyclist bao thân cây, không có xe/người."
+lo6,s01f56,p32,Cyclist,0b3a91de9ef369860ab79919a8d2e67ab580868a82387fe455cfa57d6e471ba5,AI,E6,chinh,"AI-assisted; local/visual/lo6_qc2.jpg row 2; Cam05/06: Cyclist bao cây và giá chống cây, không có xe/người."
+lo6,s01f56,p36,Pedestrian,0b3a91de9ef369860ab79919a8d2e67ab580868a82387fe455cfa57d6e471ba5,AI,E6,chinh,"AI-assisted; local/visual/lo6_qc2.jpg row 3; Cam05: Pedestrian bao thân/giá chống cây, không có người."
+lo6,s02f34,p19,Car,0b3a91de9ef369860ab79919a8d2e67ab580868a82387fe455cfa57d6e471ba5,AI,OK,,AI-assisted; local/visual/lo6_qc2.jpg row 4; Xe thật; mặt trước và đáy phù hợp sau sửa Car.
+lo6,s02f34,p28,Cyclist,0b3a91de9ef369860ab79919a8d2e67ab580868a82387fe455cfa57d6e471ba5,AI,E2,chinh,"AI-assisted; local/visual/lo6_qc3.jpg row 1; Cam03/01: xe hai bánh thật nhưng đáy cao 0,333 m, bánh trước ngoài đáy box."

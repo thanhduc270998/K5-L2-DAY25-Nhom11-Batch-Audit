@@ -1,0 +1,90 @@
+{
+  "group": "11",
+  "review_method": "AI-assisted local camera/LiDAR review; not Coach ground truth; not independent human QC",
+  "lots": {
+    "lo1": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "QC E6 4/10; lỗi box ma kiểu model, chưa xác nhận phép dịch z chung.",
+      "verdict": "Rework",
+      "root_cause": "model",
+      "opened": 13,
+      "final_file": "",
+      "confidence": "provisional_ai_reference",
+      "human_reviewed": false
+    },
+    "lo2": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "QC E6 3/10, tổng lỗi chính 5/10; gợi ý máy Release nhưng giữ Hold để rà taxonomy Bus và che khuất. Chưa xác nhận L-XY.",
+      "verdict": "Hold",
+      "root_cause": "quy trình",
+      "opened": 3,
+      "final_file": "",
+      "confidence": "provisional_ai_reference",
+      "human_reviewed": false
+    },
+    "lo3": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "QC E6 3/10 và E4 2/10; chưa xác nhận L-YAW bằng hướng vật thật. Giữ Hold để tránh xoay hàng loạt theo xe lân cận.",
+      "verdict": "Hold",
+      "root_cause": "quy trình",
+      "opened": 3,
+      "final_file": "",
+      "confidence": "provisional_ai_reference",
+      "human_reviewed": false
+    },
+    "lo4": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {
+        "scale_l": 1.16,
+        "scale_w": 1.16,
+        "scale_h": 1.16
+      },
+      "evidence": "Đã sửa L-SIZE Car; QC E6 4/9 vẫn lặp lại. Cần làm sạch lỗi model dù kích thước cải thiện.",
+      "verdict": "Rework",
+      "root_cause": "model",
+      "opened": 5,
+      "final_file": "lo4_fixed.json",
+      "confidence": "provisional_ai_reference",
+      "human_reviewed": false
+    },
+    "lo5": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "QC E6 4/12; mẫu Pedestrian trước sửa là cây. Không áp dụng dịch z hay scale chung.",
+      "verdict": "Rework",
+      "root_cause": "model",
+      "opened": 3,
+      "final_file": "",
+      "confidence": "provisional_ai_reference",
+      "human_reviewed": false
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "Car",
+      "fix": {
+        "dz": -0.5
+      },
+      "evidence": "Đã hạ Car 0,50 m; QC còn E2 trên Cyclist 3/9 và E6 4/9. Một E6 độ tin cậy thấp; bỏ mẫu đó vẫn còn E6 3/8 >30%.",
+      "verdict": "Rework",
+      "root_cause": "model",
+      "opened": 5,
+      "final_file": "lo6_fixed.json",
+      "confidence": "provisional_ai_reference",
+      "human_reviewed": false
+    }
+  }
+}
