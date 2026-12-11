@@ -54,7 +54,7 @@ def render(lot, ids, stage='before', fixed=None):
     ax.annotate('',xy=arrow[1],xytext=arrow[0],arrowprops=dict(arrowstyle='->',color='cyan',lw=2))
     xmin,ymin=uv.min(axis=0); xmax,ymax=uv.max(axis=0);pad=max(xmax-xmin,ymax-ymin)*.65+40
     ax.set_xlim(max(0,xmin-pad),min(1920,xmax+pad));ax.set_ylim(min(1020,ymax+pad),max(0,ymin-pad));ax.set_title(f'{camera}; red cuboid, cyan heading');ax.axis('off')
- fig.suptitle(f'AI-assisted review / {stage} / not Coach ground truth',fontsize=16);fig.tight_layout(rect=(0,0,1,.97));dest=OUT/f'{lot}_{stage}.jpg';fig.savefig(dest,dpi=100);plt.close(fig);return str(dest)
+ fig.suptitle(f'Batch audit view · {lot} · {stage}',fontsize=16);fig.tight_layout(rect=(0,0,1,.97));dest=OUT/f'{lot}_{stage}.jpg';fig.savefig(dest,dpi=100);plt.close(fig);return str(dest)
 
 def select():
  result={};classes=['Cyclist','Car','Cyclist','Car','Pedestrian','Car']

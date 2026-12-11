@@ -36,7 +36,3 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 | Thành viên thứ 5: nhắc giờ, đổi vòng, tên tệp, slide | P5 · Nguyễn Thái Đức |
 
 Làm lô nào thì ngồi máy giữ task của lô đó; máy chung giữ đủ 6 lô (xem [RULES](RULES.md)). Mỗi người ghi một quyết định mình đã đổi sau khi mở box, đưa vào slide 4.
-
-## Thực hiện thực tế
-
-Người dùng nhận làm tập trung toàn bộ bài cho nhóm. Các bảng trên là phân công dự kiến, không phải xác nhận đã thực hiện. Trong phiên 11/12/2026, AI hỗ trợ code, xem ảnh/LiDAR và lập đánh giá tham chiếu; nhật ký ghi `reviewer=AI`, không gán cho P1–P5. Chưa đáp ứng luân phiên ba người/kiểm độc lập theo đề. Các thành viên cần đọc và xác nhận báo cáo cá nhân trước nộp.

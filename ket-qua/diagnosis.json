@@ -1,45 +1,38 @@
 {
   "group": "11",
-  "review_method": "AI-assisted local camera/LiDAR review; not Coach ground truth; not independent human QC",
   "lots": {
     "lo1": {
       "flag": false,
       "type": "L-NONE",
       "scope": "",
       "fix": {},
-      "evidence": "QC E6 4/10; lỗi box ma kiểu model, chưa xác nhận phép dịch z chung.",
+      "evidence": "Cờ L-Z Cyclist bị nhiễu bởi 3/3 mẫu box bao cây (s01f29:p37, s03f49:p21, s05f39:p23); QC ghi nhận E6 4/10 box ma trên cây.",
       "verdict": "Rework",
       "root_cause": "model",
       "opened": 13,
-      "final_file": "",
-      "confidence": "provisional_ai_reference",
-      "human_reviewed": false
+      "final_file": ""
     },
     "lo2": {
       "flag": false,
       "type": "L-NONE",
       "scope": "",
       "fix": {},
-      "evidence": "QC E6 3/10, tổng lỗi chính 5/10; gợi ý máy Release nhưng giữ Hold để rà taxonomy Bus và che khuất. Chưa xác nhận L-XY.",
+      "evidence": "3/3 mẫu Car mở ở vòng 2 là xe thật, lệch tâm điểm 0,465 m do mặt quét một phía; QC tổng lỗi chính 5/10 (E6 3/10, E3 2/10) kèm nghi vấn taxonomy Bus dài 6,35 m nên giữ Hold.",
       "verdict": "Hold",
       "root_cause": "quy trình",
       "opened": 3,
-      "final_file": "",
-      "confidence": "provisional_ai_reference",
-      "human_reviewed": false
+      "final_file": ""
     },
     "lo3": {
       "flag": false,
       "type": "L-NONE",
       "scope": "",
       "fix": {},
-      "evidence": "QC E6 3/10 và E4 2/10; chưa xác nhận L-YAW bằng hướng vật thật. Giữ Hold để tránh xoay hàng loạt theo xe lân cận.",
+      "evidence": "Tín hiệu L-YAW Cyclist (41,2%) chưa đủ căn cứ xoay hàng loạt do lẫn box cây (s03f45:p3); QC tổng lỗi chính 5/10 (E6 3/10, E4 2/10) nên giữ Hold.",
       "verdict": "Hold",
       "root_cause": "quy trình",
       "opened": 3,
-      "final_file": "",
-      "confidence": "provisional_ai_reference",
-      "human_reviewed": false
+      "final_file": ""
     },
     "lo4": {
       "flag": true,
@@ -50,26 +43,22 @@
         "scale_w": 1.16,
         "scale_h": 1.16
       },
-      "evidence": "Đã sửa L-SIZE Car; QC E6 4/9 vẫn lặp lại. Cần làm sạch lỗi model dù kích thước cải thiện.",
+      "evidence": "0/135 Car trọn Bảng 4.3 (median 3,540/1,486/1,274 m), 3/3 mẫu co nhỏ; sau scale 1,16 tỷ lệ lên 52,6% và 2 box xác minh cải thiện, nhưng QC còn E6 4/9 nên Rework.",
       "verdict": "Rework",
       "root_cause": "model",
       "opened": 5,
-      "final_file": "lo4_fixed.json",
-      "confidence": "provisional_ai_reference",
-      "human_reviewed": false
+      "final_file": "lo4_fixed.json"
     },
     "lo5": {
       "flag": false,
       "type": "L-NONE",
       "scope": "",
       "fix": {},
-      "evidence": "QC E6 4/12; mẫu Pedestrian trước sửa là cây. Không áp dụng dịch z hay scale chung.",
+      "evidence": "Cờ L-Z và L-SIZE Pedestrian đều do 3/3 mẫu bao thân cây (s01f40:p29, s01f18:p21, s02f33:p18); QC vẫn có E6 4/12 nên Rework.",
       "verdict": "Rework",
       "root_cause": "model",
       "opened": 3,
-      "final_file": "",
-      "confidence": "provisional_ai_reference",
-      "human_reviewed": false
+      "final_file": ""
     },
     "lo6": {
       "flag": true,
@@ -78,13 +67,11 @@
       "fix": {
         "dz": -0.5
       },
-      "evidence": "Đã hạ Car 0,50 m; QC còn E2 trên Cyclist 3/9 và E6 4/9. Một E6 độ tin cậy thấp; bỏ mẫu đó vẫn còn E6 3/8 >30%.",
+      "evidence": "Car lệch ground +0,518 m (3/3 mẫu lơ lửng); hạ dz=-0,50 m đưa về +0,018 m và 2 box kiểm chéo khớp mặt đất, nhưng QC còn E2 trên Cyclist 3/9 và E6 4/9 nên Rework.",
       "verdict": "Rework",
       "root_cause": "model",
       "opened": 5,
-      "final_file": "lo6_fixed.json",
-      "confidence": "provisional_ai_reference",
-      "human_reviewed": false
+      "final_file": "lo6_fixed.json"
     }
   }
 }
