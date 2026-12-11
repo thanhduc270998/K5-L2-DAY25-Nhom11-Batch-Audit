@@ -1,3 +1,0 @@
-lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
-lo4,class,Car,scale_l;scale_w;scale_h,1.16;1.16;1.16,"3 mẫu nhỏ hơn xe trên LiDAR/camera; giữ tâm, không keep-base",135,inside_table_share=0.0,inside_table_share=0.526,s03f52:p31;s04f27:p2;AI
-lo6,class,Car,dz,-0.50,3 Car cao khỏi ground; giới hạn Car vì class khác chưa xác minh trước sửa,128,median_base_minus_ground=0.518,median_base_minus_ground=0.018,s05f41:p7;s04f47:p5;AI
