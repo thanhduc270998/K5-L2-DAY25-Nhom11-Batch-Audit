@@ -19,22 +19,6 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 
 ## Chia vòng
 
-**Nhóm 3 người**
-
-| Vòng | P1 | P2 | P3 |
-| --- | --- | --- | --- |
-| 1 · Đọc báo cáo script | lo1, lo2 | lo3, lo4 | lo5, lo6 |
-| 2 · Mở box và sửa | lo5, lo6 | lo1, lo2 | lo3, lo4 |
-| 3 · Xác minh sau sửa | lo3, lo4 | lo5, lo6 | lo1, lo2 |
-
-**Nhóm 4 người**
-
-| Vòng | P1 | P2 | P3 | P4 |
-| --- | --- | --- | --- | --- |
-| 1 · Đọc báo cáo script | lo1, lo2 | lo3, lo4 | lo5 | lo6 |
-| 2 · Mở box và sửa | lo6 | lo1, lo2 | lo3, lo4 | lo5 |
-| 3 · Xác minh sau sửa | lo5 | lo6 | lo1, lo2 | lo3, lo4 |
-
 **Nhóm 5 người**
 
 | Vòng | P1 | P2 | P3 | P4 | P5 |

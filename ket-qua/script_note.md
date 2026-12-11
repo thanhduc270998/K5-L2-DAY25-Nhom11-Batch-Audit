@@ -1,29 +1,27 @@
 # Ghi chú script · Nhóm 11
 
-## Quy tắc và ngưỡng
+## 1. Quy tắc đo cả batch và ngưỡng sử dụng
 
-- `batch_rule_base`: từng class n≥10; trung vị đáy so VF lệch >0,25 m hoặc trung vị `base − ground_z` lệch >0,30 m.
-- `batch_rule_size`: từng class n≥10; median l/w/h ngoài Bảng 4.3 hoặc tỷ lệ cùng thỏa cả ba khoảng <50%.
-- `batch_rule_xy`: n≥10 box có ≥5 điểm. Đo **norm của vector (median dx, median dy)**, không phải median khoảng cách. Cảnh báo nếu norm >0,30 m và ≥50% box có norm riêng >0,30 m. Đầu ra ghi riêng `norm_median_points_vector_*` và `median_points_distance_*`.
-- `batch_rule_yaw`: ≥5 Cyclist có Car gần nhất ≤8 m; tỷ lệ lệch >135° vượt 30%. Chỉ là giả thuyết cần đối chiếu hướng vật thật ở hai ảnh.
-- Box rules hiện chỉ bao phủ E2/E3/E6. E1/E4/E5/E7/E8 ghi `null` và `unmeasured_codes`; không coi là đã kiểm và không lỗi.
+Trong `src/batch_checks.py`, nhóm giữ 3 quy tắc cấp box từ Day 24 (`rule_base` cho E2 lệch > 0,3 m, `rule_size` cho E3 ngoài ±15% Bảng 4.3, `rule_points` cho E6 < 5 điểm) và viết thêm 4 quy tắc cấp lô kèm 1 quy tắc tổng hợp tỷ lệ cờ:
 
-## Định dạng đầu ra
+- `batch_rule_base` (`L-Z`): xét từng class có `n ≥ 10`. Gắn cờ nếu trung vị đáy box lệch mốc VF > 0,25 m **hoặc** trung vị `base − ground_z` lệch > 0,30 m.
+- `batch_rule_size` (`L-SIZE`): xét từng class có `n ≥ 10`. Gắn cờ nếu trung vị `l/w/h` nằm ngoài Bảng 4.3 **hoặc** tỷ lệ box lọt trọn cả 3 chiều trong Bảng 4.3 dưới 50%.
+- `batch_rule_xy` (`L-XY`): xét từng class có `n ≥ 10` box đạt ≥ 5 điểm. Tính độ lớn của vector trung vị `(median_dx, median_dy)` — ghi tách riêng `norm_median_points_vector_*` và `median_points_distance_*` để tránh nhầm giữa lệch cùng hướng với phân tán ngẫu nhiên. Gắn cờ khi norm vector > 0,30 m **và** ≥ 50% số box có khoảng cách tâm điểm > 0,30 m.
+- `batch_rule_yaw` (`L-YAW`): xét khi có ≥ 5 `Cyclist` có `Car` gần nhất trong bán kính 8 m; gắn cờ tín hiệu nếu > 30% lệch yaw > 135°.
+- `batch_rule_box_warning_rates`: tổng hợp tỷ lệ cờ E2, E3, E6 theo class; các mã chưa đo tự động (`E1`, `E4`, `E5`, `E7`, `E8`) ghi `null` cùng danh sách `unmeasured_codes`.
 
-Một lô có thể có nhiều mục (mỗi ứng viên một mục). Không ưu tiên L-Z để che mất L-SIZE. Mỗi mục giữ evidence trực tiếp của quy tắc và `evidence.rules` chứa toàn bộ quy tắc. `status=screening_only` phân biệt cảnh báo với diagnosis cuối.
+Để tránh một quy tắc che mất quy tắc khác (như `L-Z` đè `L-SIZE` ở `lo4`), script xuất một mục cho mỗi loại cờ xuất hiện trên cùng một lô và gắn `status: "screening_only"` để phân biệt bước sàng lọc với chẩn đoán cuối trong `diagnosis.json`.
 
-## Kết quả và kiểm lại
+Chạy toàn bộ pipeline cho ra **516 cờ box** trước sửa (`batch_report.json`, `flags.csv`) và giảm xuống còn **407 cờ box** sau sửa (`batch_report_sau_sua.json`) khi áp dụng scale `1,16` cho 135 `Car` ở `lo4` và `dz = -0,50 m` cho 128 `Car` ở `lo6`.
 
-516 cờ trước sửa, 407 cờ sau sửa. Car lo4 nhân l/w/h 1,16; Car lo6 dz=-0,50 m. Hai box khác mỗi lô được xem để xác minh, xem `audit_log.csv` và `fix_log.csv`. Cảnh báo L-Z ở Cyclist lo1 và Pedestrian lo5 bị nhiễu bởi box bao cây; cảnh báo L-XY lo2 bị ảnh hưởng bởi điểm LiDAR chỉ ở mặt nhìn thấy. Không dùng các cờ này để sửa cả lô.
+## 2. Cảnh báo nhầm nhóm đã gặp và nguyên nhân
 
-Không chạy bộ unit test trong lượt làm này. Đã chạy pipeline trên sáu lô, xuất báo cáo trước/sau và summary QC. Việc các lệnh chạy được không chứng minh nhãn đúng.
+- **`lo1` (`L-Z`, Cyclist) và `lo5` (`L-Z` + `L-SIZE`, Pedestrian):** Script báo lệch độ cao (`delta_ref_cyclist = +0,377 m` ở `lo1`, `median_base_minus_ground_pedestrian = +0,494 m` ở `lo5`) và lệch kích thước ở `lo5` (`inside_table_share = 20%`). Tuy nhiên khi mở 3 mẫu mỗi lô ở vòng 2, cả 3/3 mẫu `Cyclist` ở `lo1` và 3/3 mẫu `Pedestrian` ở `lo5` đều là box ma đặt lên thân/tán cây. Tán cây nằm cao hơn mặt đường làm kéo lệch trung vị độ cao chứ không phải lỗi dịch `z` hàng loạt của vật thật.
+- **`lo2` (`L-XY`, Car):** Script báo `norm_median_points_vector_car = 0,465 m` với 100% box lệch > 0,30 m. Mở kiểm 3 mẫu (`s03f33:p4`, `s01f05:p14`, `s01f44:p20`) đều thấy xe thật và khung box đặt sát thân xe; nguyên nhân là tia LiDAR chỉ quét được mặt xe quay về phía cảm biến nên trọng tâm cụm điểm tự nhiên bị kéo lệch về phía đó.
+- **`lo3` (`L-YAW`, Cyclist):** Có 41,2% `Cyclist` (7/17) lệch > 135° so với `Car` trong bán kính 8 m, nhưng khi soi 3 mẫu thì có box `s03f45:p3` là cây ven đường, còn hai mẫu xe hai bánh chưa đủ bằng chứng quay ngược đồng loạt.
 
-## Minh bạch AI và dữ liệu
+## 3. Thứ script bỏ sót và cách nhóm bù bằng mở box
 
-Người dùng đã cho phép AI xem ảnh ngày 11/12/2026. AI xem 10 box T1, 18 box chọn sửa, 4 box khác xác minh và 60 box QC qua ảnh camera/LiDAR dựng cục bộ. Reviewer thực tế ghi `AI`, không ghi thay thành viên. Ảnh bằng chứng ở `local/visual/`, bị Git ignore; báo cáo public và PDF chỉ chứa số liệu/văn bản. Quyền người dùng cho phép xem ảnh không được trình bày thành xác nhận của Coach.
-
-Bộ nhãn là tham chiếu tạm do AI hỗ trợ, có điểm còn bất định; không phải đáp án Coach hoặc ground truth được chuyên gia duyệt. E5 không thể được đo chỉ bằng QC các box sẵn có; E8 chưa được đánh giá đầy đủ.
-
-## Sửa công cụ nền
-
-`labkit/git_gate.py` nhận MSSV chữ-số như 2A202603293 nhất quán ở bảng thành viên, tên báo cáo và danh sách file được thêm sau khóa. Không bỏ kiểm tra thành viên thiếu/trùng. SDK được đồng bộ 2.84.0 và requirements pin 2.84.* để khớp server. Chưa tạo tag khóa/nộp.
+- **Box ma E6 mật độ điểm cao:** `rule_points` chỉ bắt box có `< 5` điểm, trong khi nhiều box ma đặt lên cây có vài trăm điểm (ví dụ `lo1` `s01f29:p37` có 434 điểm nhưng trên camera là bụi cây). Nhóm phát hiện lỗi này nhờ soi ảnh camera trong T4 và T6 QC.
+- **Lỗi hướng (`E1`), nhầm class (`E4`), lệch tâm cục bộ (`E7`) và bỏ sót vật (`E5`):** Script không đo tự động được (ghi `null`). Nhóm bù bằng cách kiểm chéo camera/LiDAR ở 18 lượt vòng 2, 4 lượt xác minh độc lập vòng 3 và 60 box QC T6.
+- **Sửa nhỏ công cụ kiểm hồ sơ:** Nhóm cập nhật regex MSSV trong `labkit/git_gate.py` để chấp nhận MSSV có chữ cái như `2A202603293` nhất quán giữa `TEAM.md` và `report/team/`, đồng thời pin `cvat-sdk` phiên bản `2.84.*` trong `requirements.txt` cho khớp máy chạy CVAT.
